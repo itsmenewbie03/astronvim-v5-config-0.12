@@ -47,3 +47,9 @@ vim.api.nvim_create_autocmd("FileType", {
   pattern = "gitcommit",
   callback = function() vim.opt_local.colorcolumn = "50,72" end,
 })
+
+-- INFO: fuck codelens
+vim.lsp.codelens.enable(false)
+
+-- INFO: I want to sometimes see whitespaces
+vim.opt.listchars = { space = "·", tab = "▸ ", trail = "·", nbsp = "␣", eol = "↴" }

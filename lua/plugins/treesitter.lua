@@ -1,14 +1,11 @@
--- Customize Treesitter
-
----@type LazySpec
 return {
-  "nvim-treesitter/nvim-treesitter",
+  "AstroNvim/astrocore",
+  ---@type AstroCoreOpts
   opts = {
-    auto_install = false,
-    ensure_installed = {
-      "lua",
-      "vim",
-      -- add more arguments for adding more treesitter parsers
+    -- Configuration of treesitter features in Neovim
+    treesitter = {
+      ensure_installed = { "lua", "vim", "vimdoc" },
+      auto_install = false,
     },
   },
 }
